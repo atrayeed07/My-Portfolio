@@ -327,6 +327,16 @@ function initContactForm() {
     btn.innerHTML = "<span>Sending...</span>";
     btn.disabled = true;
 
+    const name = document.getElementById("name").value;
+    const email = document.getElementById("email").value;
+    const subject = document.getElementById("subject").value;
+    const message = document.getElementById("message").value;
+
+    // Send to WhatsApp
+    const whatsappText = `Hello, I am ${name}.\nEmail: ${email}\nSubject: ${subject}\nMessage:\n${message}`;
+    const whatsappUrl = `https://wa.me/918910206311?text=${encodeURIComponent(whatsappText)}`;
+    window.open(whatsappUrl, '_blank');
+
     // Send email using FormSubmit
     fetch("https://formsubmit.co/ajax/alipd71@gmail.com", {
         method: "POST",
@@ -335,10 +345,10 @@ function initContactForm() {
             'Accept': 'application/json'
         },
         body: JSON.stringify({
-            name: document.getElementById("name").value,
-            email: document.getElementById("email").value,
-            subject: document.getElementById("subject").value,
-            message: document.getElementById("message").value
+            name: name,
+            email: email,
+            subject: subject,
+            message: message
         })
     })
     .then(response => response.json())
