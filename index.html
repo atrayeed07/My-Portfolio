@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Atrayee Das — Computer Engineering Student</title>
+  <meta name="description" content="Portfolio of Atrayee Das — A curious mind stepping into the tech world. BTech Computer Engineering student at JIS University, Kolkata." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Inter:wght@300;400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+  <div class="preloader" id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-text">
+        <span class="pre-char">A</span><span class="pre-char">T</span><span class="pre-char">R</span><span class="pre-char">A</span><span class="pre-char">Y</span><span class="pre-char">E</span><span class="pre-char">E</span>
+      </div>
+      <div class="preloader-bar"><div class="preloader-fill" id="preloader-fill"></div></div>
+      <div class="preloader-percent" id="preloader-percent">0%</div>
+    </div>
+  </div>
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#home" class="nav-logo"><span class="logo-bracket">&lt;</span>AD<span class="logo-bracket">/&gt;</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#simulations" class="nav-link">Experience</a></li><li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Let&#39;s Talk</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+    </div>
+  </nav>
+  <section class="hero" id="home">
+    <canvas class="hero-canvas" id="hero-canvas"></canvas>
+    <div class="hero-noise"></div>
+    <div class="hero-container">
+      <div class="hero-content">
+        <div class="hero-badge reveal-up"><span class="badge-dot"></span>Available for Internship &amp; Collaboration</div>
+        <h1 class="hero-title">
+          <span class="title-line reveal-up" data-delay="0.1">Atrayee</span>
+          <span class="title-line reveal-up accent-line" data-delay="0.2">Das.</span>
+        </h1>
+        <p class="hero-role reveal-up" data-delay="0.3"><span class="role-icon">&#8984;</span>Computer Engineering Student &amp; Tech Explorer</p>
+        <p class="hero-tagline reveal-up" data-delay="0.4">Curious mind stepping into the tech world — building digital experiences that matter.</p>
+        <div class="hero-cta reveal-up" data-delay="0.5">
+          <a href="#projects" class="btn-primary"><span>View My Work</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          <a href="https://www.linkedin.com/in/atrayee-das-309b51381" target="_blank" class="btn-secondary"><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn</a>
+          <a href="https://github.com/atrayeed07" target="_blank" class="btn-secondary"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>GitHub</a>
+        </div>
+        <div class="hero-stats reveal-up" data-delay="0.6">
+          <div class="stat-item"><span class="stat-number">2029</span><span class="stat-label">Graduating</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat-item"><span class="stat-number">JIS</span><span class="stat-label">University</span></div>
+          <div class="stat-divider"></div>
+          <div class="stat-item"><span class="stat-number">KOL</span><span class="stat-label">Kolkata, IN</span></div>
+        </div>
+      </div>
+      <div class="hero-visual reveal-right" data-delay="0.3">
+        <div class="portrait-wrapper">
+          <div class="portrait-ring portrait-ring-1"></div>
+          <div class="portrait-ring portrait-ring-2"></div>
+          <div class="portrait-orb portrait-orb-1"></div>
+          <div class="portrait-orb portrait-orb-2"></div>
+          <div class="portrait-frame"><img src="assets/images/portrait.png" alt="Atrayee Das" class="portrait-img" /></div>
+          <div class="portrait-badge-float"><span>BTech CSE</span></div>
+          <div class="portrait-badge-float-2"><span>&#127919; <span id="dynamic-role">Problem Solver</span></span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator"><span>Scroll</span><div class="scroll-line"><div class="scroll-dot"></div></div></div>
+  </section>
+  <div class="ticker-wrap">
+    <div class="ticker-track" id="ticker-track">
+      <span>Computer Engineering</span><span class="ticker-dot">&#10022;</span>
+      <span>Problem Solving</span><span class="ticker-dot">&#10022;</span>
+      <span>JIS University</span><span class="ticker-dot">&#10022;</span>
+      <span>Hindi &amp; Bengali</span><span class="ticker-dot">&#10022;</span>
+      <span>Kolkata, India</span><span class="ticker-dot">&#10022;</span>
+      <span>BTech 2029</span><span class="ticker-dot">&#10022;</span>
+      <span>Tech Explorer</span><span class="ticker-dot">&#10022;</span>
+      <span>Computer Engineering</span><span class="ticker-dot">&#10022;</span>
+      <span>Problem Solving</span><span class="ticker-dot">&#10022;</span>
+      <span>JIS University</span><span class="ticker-dot">&#10022;</span>
+      <span>Hindi &amp; Bengali</span><span class="ticker-dot">&#10022;</span>
+      <span>Kolkata, India</span><span class="ticker-dot">&#10022;</span>
+      <span>BTech 2029</span><span class="ticker-dot">&#10022;</span>
+    </div>
+  </div>
+  <section class="about section" id="about">
+    <div class="container">
+      <div class="section-label reveal-up">About Me</div>
+      <div class="about-grid">
+        <div class="about-left">
+          <h2 class="section-title reveal-up">A curious mind <br/><span class="accent-text">stepping into</span><br/>the tech world</h2>
+          <p class="about-desc reveal-up">I'm Atrayee Das, a BTech Computer Engineering student at JIS University, Kolkata. My passion lies at the intersection of creative thinking and technical problem solving. I approach every challenge with curiosity and determination.</p>
+          <p class="about-desc reveal-up">Fluent in Hindi and Bengali, I thrive in collaborative environments and love turning complex ideas into clean, efficient solutions. Currently exploring the vast landscape of computer science.</p>
+          <div class="about-links reveal-up">
+            <a href="https://www.linkedin.com/in/atrayee-das-309b51381" target="_blank" class="about-link"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>LinkedIn Profile</a>
+            <a href="https://github.com/atrayeed07" target="_blank" class="about-link"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>GitHub Profile</a>
+          </div>
+        </div>
+        <div class="about-right">
+          <div class="about-cards">
+            <div class="about-card reveal-up card-3d" data-delay="0.1"><div class="card-icon">&#127891;</div><div class="card-content"><h4>Education</h4><p>BTech Computer Engineering at JIS University (2025–2029)</p></div></div>
+            <div class="about-card reveal-up card-3d" data-delay="0.2"><div class="card-icon">&#128205;</div><div class="card-content"><h4>Location</h4><p>Kolkata, West Bengal, India</p></div></div>
+            <div class="about-card reveal-up card-3d" data-delay="0.3"><div class="card-icon">&#128172;</div><div class="card-content"><h4>Languages</h4><p>Hindi · Bengali · English</p></div></div>
+            <div class="about-card reveal-up card-3d" data-delay="0.4"><div class="card-icon">&#128301;</div><div class="card-content"><h4>Interests</h4><p>Problem Solving · Tech · Innovation</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="skills section" id="skills">
+    <div class="skills-bg-canvas" id="skills-canvas"></div>
+    <div class="container">
+      <div class="section-label reveal-up">Expertise</div>
+      <h2 class="section-title reveal-up">What I bring<br/><span class="accent-text">to the table</span></h2>
+      <div class="skills-grid">
+        <div class="skill-category reveal-up card-3d" data-delay="0.1">
+          <div class="skill-cat-icon"><svg viewBox="0 0 50 50" fill="none"><circle cx="25" cy="25" r="20" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="4 2"/><path d="M15 25L22 32L35 18" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h3>Problem Solving</h3>
+          <p>Analytical thinking and structured approach to breaking down complex problems into manageable solutions.</p>
+          <div class="skill-tags"><span>Logic</span><span>Algorithms</span><span>Critical Thinking</span></div>
+        </div>
+        <div class="skill-category reveal-up card-3d" data-delay="0.2">
+          <div class="skill-cat-icon"><svg viewBox="0 0 50 50" fill="none"><rect x="8" y="12" width="34" height="26" rx="3" stroke="var(--accent)" stroke-width="1.5"/><path d="M16 22L20 26L16 30M24 30H30" stroke="var(--accent)" stroke-width="2" stroke-linecap="round"/></svg></div>
+          <h3>Programming</h3>
+          <p>Building knowledge in core programming concepts and languages as part of the BTech Computer Engineering curriculum.</p>
+          <div class="skill-tags"><span>C/C++</span><span>Python</span><span>Data Structures</span></div>
+        </div>
+        <div class="skill-category reveal-up card-3d" data-delay="0.3">
+          <div class="skill-cat-icon"><svg viewBox="0 0 50 50" fill="none"><circle cx="25" cy="18" r="8" stroke="var(--accent)" stroke-width="1.5"/><path d="M10 40c0-8.284 6.716-15 15-15s15 6.716 15 15" stroke="var(--accent)" stroke-width="1.5"/></svg></div>
+          <h3>Communication</h3>
+          <p>Effective multilingual communicator fluent in Hindi and Bengali, with strong interpersonal and collaborative skills.</p>
+          <div class="skill-tags"><span>Hindi</span><span>Bengali</span><span>Teamwork</span></div>
+        </div>
+        <div class="skill-category reveal-up card-3d" data-delay="0.4">
+          <div class="skill-cat-icon"><svg viewBox="0 0 50 50" fill="none"><path d="M25 8L30 18L42 19.5L33.5 27.5L35.5 39.5L25 34L14.5 39.5L16.5 27.5L8 19.5L20 18L25 8Z" stroke="var(--accent)" stroke-width="1.5" stroke-linejoin="round"/></svg></div>
+          <h3>Curiosity &amp; Growth</h3>
+          <p>Relentlessly curious about new technologies — always learning, adapting, and pushing beyond comfort zones.</p>
+          <div class="skill-tags"><span>Learning</span><span>Adaptability</span><span>Innovation</span></div>
+        </div>
+      </div>
+      
+      <h3 class="section-label reveal-up" style="margin-top: 80px; text-align: center; display: block;">Technologies & Tools</h3>
+      <div class="tech-stack reveal-up">
+        <div class="tech-item"><i class="devicon-python-plain colored"></i><span>Python</span></div>
+        <div class="tech-item"><i class="devicon-java-plain colored"></i><span>Java</span></div>
+        <div class="tech-item"><i class="devicon-cplusplus-plain colored"></i><span>C++</span></div>
+        <div class="tech-item"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+        <div class="tech-item"><i class="devicon-tensorflow-original colored"></i><span>TensorFlow</span></div>
+        <div class="tech-item"><i class="devicon-pytorch-original colored"></i><span>PyTorch</span></div>
+        <div class="tech-item">
+          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="#7c5cfc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/></svg>
+          <span>DSA</span>
+        </div>
+        <div class="tech-item">
+          <i class="devicon-html5-plain colored"></i>
+          <i class="devicon-css3-plain colored"></i>
+          <span>HTML/CSS</span>
+        </div>
+      </div>
+      
+    </div>
+  </section>
+  <section class="education section" id="education">
+    <div class="container">
+      <div class="section-label reveal-up">Academic Journey</div>
+      <h2 class="section-title reveal-up">Education &amp;<br/><span class="accent-text">Background</span></h2>
+      <div class="timeline">
+        <div class="timeline-item reveal-up" data-delay="0.1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-line"></div>
+          <div class="timeline-content card-3d">
+            <div class="timeline-date">September 2025 — September 2029</div>
+            <h3 class="timeline-title">JIS University</h3>
+            <p class="timeline-sub">Bachelor of Technology — BTech, Computer Engineering</p>
+            <p class="timeline-desc">Currently pursuing my degree in Computer Engineering, immersing in core CS fundamentals, algorithms, data structures, and modern computing paradigms.</p>
+            <div class="timeline-badges"><span>Computer Engineering</span><span>BTech</span><span>Kolkata</span></div>
+          </div>
+        </div>
+        <div class="timeline-item reveal-up" data-delay="0.2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content card-3d">
+            <div class="timeline-date">Completed 2025</div>
+            <h3 class="timeline-title">Heritage Academy High School</h3>
+            <p class="timeline-sub">Higher Secondary Education — India</p>
+            <p class="timeline-desc">Completed schooling at Heritage Academy High School, building a strong academic foundation that sparked passion for technology and computing.</p>
+            <div class="timeline-badges"><span>Science Stream</span><span>Heritage Academy</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="projects section" id="projects">
+    <div class="container">
+      <div class="section-label reveal-up">My Work</div>
+      <div class="projects-header">
+        <h2 class="section-title reveal-up">Featured<br/><span class="accent-text">Projects</span></h2>
+        <p class="projects-sub reveal-up">Explorations and builds from my academic journey</p>
+      </div>
+      <div class="projects-grid">
+        <div class="project-card reveal-up card-3d" data-delay="0.1">
+          <div class="project-num">01</div>
+          <div class="project-visual"><div class="project-mockup pm-1"><div class="pm-bar"></div><div class="pm-lines"><div class="pm-line"></div><div class="pm-line short"></div><div class="pm-line"></div><div class="pm-line short"></div></div></div></div>
+          <div class="project-info">
+            <div class="project-tags"><span>Academic</span><span>Algorithms</span></div>
+            <h3>Data Structures Exploration</h3>
+            <p>Implementing and visualizing fundamental data structures as part of my CS curriculum. Hands-on practice with arrays, linked lists, trees, and graphs.</p>
+            <a href="#" class="project-link"><span>View Project</span><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+        <div class="project-card project-card-featured reveal-up card-3d" data-delay="0.2">
+          <div class="project-num">02</div>
+          <div class="project-visual"><div class="project-mockup pm-2"><div class="pm-circle-grid"><div class="pm-circle"></div><div class="pm-circle"></div><div class="pm-circle big"></div><div class="pm-circle"></div></div></div></div>
+          <div class="project-info">
+            <div class="project-tags"><span>Problem Solving</span><span>Logic</span></div>
+            <h3>Algorithmic Problem Sets</h3>
+            <p>Tackling competitive programming challenges and algorithmic problems to sharpen analytical thinking and coding efficiency.</p>
+            <a href="#" class="project-link"><span>View Project</span><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+        <div class="project-card reveal-up card-3d" data-delay="0.3">
+          <div class="project-num">03</div>
+          <div class="project-visual"><div class="project-mockup pm-3"><div class="pm-code"><div class="pm-code-line"><span class="c-pink">const</span> <span class="c-blue">future</span> = <span class="c-green">"bright"</span>;</div><div class="pm-code-line"><span class="c-pink">let</span> <span class="c-blue">atrayee</span> = {};</div><div class="pm-code-line"><span class="c-blue">atrayee</span>.<span class="c-green">passion</span> = <span class="c-orange">true</span>;</div></div></div></div>
+          <div class="project-info">
+            <div class="project-tags"><span>Web Dev</span><span>Beginner</span></div>
+            <h3>Web Development Journey</h3>
+            <p>Learning and building with HTML, CSS, and JavaScript — creating small projects that combine creativity with technical skill.</p>
+            <a href="#" class="project-link"><span>View Project</span><svg width="14" height="14" viewBox="0 0 16 16" fill="none"><path d="M3 8H13M13 8L9 4M13 8L9 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+    <section class="simulations section" id="simulations">
+    <div class="container">
+      <div class="section-label reveal-up">Virtual Experience</div>
+      <div class="simulations-header">
+        <h2 class="section-title reveal-up">Job Simulations &amp;<br/><span class="accent-text">Certifications</span></h2>
+        <p class="simulations-sub reveal-up">Industry-recognized virtual experience programs completed via Forage</p>
+      </div>
+      <div class="sim-grid">
+
+        <div class="sim-card reveal-up card-3d" data-delay="0.1">
+          <div class="sim-top">
+            <div class="sim-logo sim-logo-gs">
+              <svg viewBox="0 0 60 60" fill="none"><rect width="60" height="60" rx="12" fill="#1B3D6E"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="22" font-weight="700" fill="white" font-family="Arial">GS</text></svg>
+            </div>
+            <div class="sim-meta">
+              <span class="sim-company">Goldman Sachs</span>
+              <span class="sim-type">Software Engineering</span>
+            </div>
+            <div class="sim-badge-status sim-badge-done">Completed</div>
+          </div>
+          <h3 class="sim-title">Software Engineering Virtual Experience</h3>
+          <p class="sim-desc">Assessed IT security, identified password vulnerabilities, and proposed improvements using cryptographic best practices in a real-world banking infrastructure context.</p>
+          <div class="sim-skills">
+            <span>Cryptography</span><span>Password Security</span><span>IT Audit</span>
+          </div>
+          <div class="sim-footer">
+            <div class="sim-provider">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              via Forage
+            </div>
+            <a href="#" class="sim-cert-link">View Certificate &#8599;</a>
+          </div>
+        </div>
+
+        <div class="sim-card reveal-up card-3d sim-card-featured" data-delay="0.2">
+          <div class="sim-top">
+            <div class="sim-logo sim-logo-jp">
+              <svg viewBox="0 0 60 60" fill="none"><rect width="60" height="60" rx="12" fill="#003087"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="15" font-weight="700" fill="white" font-family="Arial">JPM</text></svg>
+            </div>
+            <div class="sim-meta">
+              <span class="sim-company">JPMorgan Chase</span>
+              <span class="sim-type">Software Engineering</span>
+            </div>
+            <div class="sim-badge-status sim-badge-done">Completed</div>
+          </div>
+          <h3 class="sim-title">Software Engineering Virtual Experience</h3>
+          <p class="sim-desc">Set up a local dev environment, fixed broken repository files, and used JPMorgan's open-source Perspective library to create a real-time data visualization dashboard for traders.</p>
+          <div class="sim-skills">
+            <span>Python</span><span>React</span><span>Data Visualization</span><span>Git</span>
+          </div>
+          <div class="sim-footer">
+            <div class="sim-provider">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              via Forage
+            </div>
+            <a href="#" class="sim-cert-link">View Certificate &#8599;</a>
+          </div>
+        </div>
+
+        <div class="sim-card reveal-up card-3d" data-delay="0.3">
+          <div class="sim-top">
+            <div class="sim-logo sim-logo-acc">
+              <svg viewBox="0 0 60 60" fill="none"><rect width="60" height="60" rx="12" fill="#A100FF"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="18" font-weight="700" fill="white" font-family="Arial">ACC</text></svg>
+            </div>
+            <div class="sim-meta">
+              <span class="sim-company">Accenture</span>
+              <span class="sim-type">Developer &amp; Technology</span>
+            </div>
+            <div class="sim-badge-status sim-badge-done">Completed</div>
+          </div>
+          <h3 class="sim-title">Developer &amp; Technology Virtual Experience</h3>
+          <p class="sim-desc">Explored software development lifecycles (SDLC), designed architecture for a news app, and got hands-on with algorithmic thinking and Agile project management methodologies.</p>
+          <div class="sim-skills">
+            <span>SDLC</span><span>Agile</span><span>Architecture</span><span>Algorithms</span>
+          </div>
+          <div class="sim-footer">
+            <div class="sim-provider">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              via Forage
+            </div>
+            <a href="#" class="sim-cert-link">View Certificate &#8599;</a>
+          </div>
+        </div>
+
+        <div class="sim-card reveal-up card-3d" data-delay="0.4">
+          <div class="sim-top">
+            <div class="sim-logo sim-logo-tcs">
+              <svg viewBox="0 0 60 60" fill="none"><rect width="60" height="60" rx="12" fill="#0052CC"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="18" font-weight="700" fill="white" font-family="Arial">TCS</text></svg>
+            </div>
+            <div class="sim-meta">
+              <span class="sim-company">TCS iON</span>
+              <span class="sim-type">Career Edge</span>
+            </div>
+            <div class="sim-badge-status sim-badge-done">Completed</div>
+          </div>
+          <h3 class="sim-title">Career Edge — Young Professional Program</h3>
+          <p class="sim-desc">Completed TCS iON's young professional program covering business communication, cognitive skills, emotional intelligence, and workplace readiness for the modern IT industry.</p>
+          <div class="sim-skills">
+            <span>Business Communication</span><span>Cognitive Skills</span><span>EQ</span>
+          </div>
+          <div class="sim-footer">
+            <div class="sim-provider">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              via TCS iON
+            </div>
+            <a href="#" class="sim-cert-link">View Certificate &#8599;</a>
+          </div>
+        </div>
+
+        <div class="sim-card reveal-up card-3d" data-delay="0.5">
+          <div class="sim-top">
+            <div class="sim-logo sim-logo-cog">
+              <svg viewBox="0 0 60 60" fill="none"><rect width="60" height="60" rx="12" fill="#1565C0"/><text x="50%" y="58%" dominant-baseline="middle" text-anchor="middle" font-size="13" font-weight="700" fill="white" font-family="Arial">COG</text></svg>
+            </div>
+            <div class="sim-meta">
+              <span class="sim-company">Cognizant</span>
+              <span class="sim-type">Agile Methodology</span>
+            </div>
+            <div class="sim-badge-status sim-badge-progress">In Progress</div>
+          </div>
+          <h3 class="sim-title">Agile Methodology Virtual Experience</h3>
+          <p class="sim-desc">Practicing Agile/Scrum methodologies, sprint planning, and working through team collaboration scenarios in a simulated enterprise software delivery environment.</p>
+          <div class="sim-skills">
+            <span>Scrum</span><span>Sprint Planning</span><span>Agile</span>
+          </div>
+          <div class="sim-footer">
+            <div class="sim-provider">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+              via Forage
+            </div>
+            <span class="sim-cert-in-progress">In Progress...</span>
+          </div>
+        </div>
+
+        <div class="sim-card sim-card-cta reveal-up card-3d" data-delay="0.6">
+          <div class="sim-cta-inner">
+            <div class="sim-cta-icon">
+              <svg viewBox="0 0 60 60" fill="none"><circle cx="30" cy="30" r="28" stroke="var(--accent)" stroke-width="1.5" stroke-dasharray="6 3"/><path d="M30 20v20M20 30h20" stroke="var(--accent)" stroke-width="2.5" stroke-linecap="round"/></svg>
+            </div>
+            <h3>More coming soon</h3>
+            <p>Actively exploring new virtual programs and certifications on Forage, Coursera &amp; NPTEL.</p>
+            <a href="https://www.theforage.com/" target="_blank" class="btn-secondary" style="font-size:0.8rem;padding:10px 20px;margin-top:8px;">Browse Forage &#8599;</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+  <section class="contact section" id="contact">
+    <div class="container">
+      <div class="contact-inner">
+        <div class="contact-left">
+          <div class="section-label reveal-up">Get In Touch</div>
+          <h2 class="section-title reveal-up">Let&#39;s build<br/><span class="accent-text">something</span><br/>together</h2>
+          <p class="contact-desc reveal-up">Whether you&#39;re interested in collaborating on a project, looking for a motivated intern, or just want to connect — my inbox is always open.</p>
+          <div class="contact-info reveal-up">
+            <a href="https://www.linkedin.com/in/atrayee-das-309b51381" target="_blank" class="contact-info-item">
+              <div class="contact-info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></div>
+              <div><div class="contact-info-label">LinkedIn</div><div class="contact-info-value">atrayee-das-309b51381</div></div>
+            </a>
+            </a>
+            <a href="mailto:alipd71@gmail.com" class="contact-info-item">
+              <div class="contact-info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg></div>
+              <div><div class="contact-info-label">Email</div><div class="contact-info-value">alipd71@gmail.com</div></div>
+            </a>
+            <a href="https://github.com/atrayeed07" target="_blank" class="contact-info-item">
+              <div class="contact-info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></div>
+              <div><div class="contact-info-label">GitHub</div><div class="contact-info-value">atrayeed07</div></div>
+            </a>
+            <a href="https://wa.me/918910206311" target="_blank" class="contact-info-item">
+              <div class="contact-info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg></div>
+              <div><div class="contact-info-label">WhatsApp</div><div class="contact-info-value">+91 891 020 6311</div></div>
+            </a>
+            <div class="contact-info-item">
+              <div class="contact-info-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></div>
+              <div><div class="contact-info-label">Location</div><div class="contact-info-value">Kolkata, West Bengal, India</div></div>
+            </div>
+          </div>
+        </div>
+        <div class="contact-right reveal-up" data-delay="0.2">
+          <form class="contact-form" id="contact-form">
+            <div class="form-group"><label for="name">Your Name</label><input type="text" id="name" name="name" placeholder="Jane Smith" required /></div>
+            <div class="form-group"><label for="email">Email Address</label><input type="email" id="email" name="email" placeholder="jane@example.com" required /></div>
+            <div class="form-group"><label for="subject">Subject</label><input type="text" id="subject" name="subject" placeholder="Internship Opportunity" /></div>
+            <div class="form-group"><label for="message">Message</label><textarea id="message" name="message" placeholder="Tell me about your project or opportunity..." rows="5" required></textarea></div>
+            <button type="submit" class="btn-primary form-submit" id="form-submit-btn"><span>Send Message</span><svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M14 2L2 8.5L6.5 10M14 2L9.5 14L6.5 10M14 2L6.5 10" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <a href="#home" class="footer-logo"><span class="logo-bracket">&lt;</span>AD<span class="logo-bracket">/&gt;</span></a>
+        <div class="footer-tagline">Curious mind. Future engineer.</div>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/atrayee-das-309b51381" target="_blank" class="footer-social" aria-label="LinkedIn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
+          <a href="https://github.com/atrayeed07" target="_blank" class="footer-social" aria-label="GitHub"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg></a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Atrayee Das. Built with love.</p>
+        <p>Kolkata, India</p>
+      </div>
+    </div>
+  </footer>
+  <div class="mobile-menu" id="mobile-menu">
+    <div class="mobile-menu-inner">
+      <ul class="mobile-nav-links">
+        <li><a href="#about" class="mobile-nav-link">About</a></li>
+        <li><a href="#skills" class="mobile-nav-link">Skills</a></li>
+        <li><a href="#education" class="mobile-nav-link">Education</a></li>
+        <li><a href="#projects" class="mobile-nav-link">Projects</a></li><li><a href="#simulations" class="mobile-nav-link">Experience</a></li>
+        <li><a href="#contact" class="mobile-nav-link">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r134/three.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
+
+
